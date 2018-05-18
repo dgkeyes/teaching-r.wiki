@@ -1,1 +1,1 @@
-[RBootcamp](https://www.datacamp.com/courses/rbootcamp)
+[RBootcamp (Ted Laderas)](https://www.datacamp.com/courses/rbootcamp)
