@@ -2,3 +2,5 @@
 
 * [Data Science Course in a Box](https://github.com/rstudio-education/datascience-box)
 
+* [Teach the tidyverse to beginners](http://varianceexplained.org/r/teach-tidyverse/)
+
